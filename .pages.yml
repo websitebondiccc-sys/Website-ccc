@@ -1,0 +1,149 @@
+# Pages CMS settings: this decides what Cameron can edit at app.pagescms.org.
+# Photos he uploads go into public/images.
+# "Google title" and "Google description" are what shows in Google search results.
+
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: site
+    label: Contact details and footer
+    type: file
+    path: src/data/site.json
+    fields:
+      - { name: business_name, label: Business name, type: string }
+      - { name: phone, label: Phone number, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: top_bar, label: Text in the dark bar at the very top, type: string }
+      - { name: badge, label: "Badge text (e.g. Fully insured)", type: string }
+      - { name: service_area, label: Service area (Contact page), type: string }
+      - { name: reply_time, label: "Reply time (e.g. We reply within 48 hours.)", type: string }
+      - { name: footer_text, label: Footer text under the logo, type: text }
+      - { name: footer_address, label: Footer address line, type: string }
+      - { name: locality, label: "Suburb for Google (e.g. Bondi)", type: string }
+      - { name: region, label: "State for Google (e.g. NSW)", type: string }
+      - { name: postcode, label: Postcode for Google, type: string }
+      - { name: areas_served, label: Areas served (for Google), type: string, list: true }
+      - { name: legal_line, label: "Copyright and ABN line", type: string }
+      - { name: cta_title, label: Blue band title (bottom of pages), type: string }
+      - { name: cta_text, label: Blue band text, type: text }
+
+  - name: home
+    label: Home page
+    type: file
+    path: src/data/home.json
+    fields:
+      - { name: seo_title, label: Google title, type: string }
+      - { name: meta_description, label: Google description, type: text }
+      - { name: h1, label: Main headline, type: string }
+      - { name: subheading, label: Text under the headline, type: text }
+      - { name: badges, label: Small badges above the headline, type: string, list: true }
+      - { name: hero_trust, label: "Line next to the stars (e.g. Trusted by ADCO & ICON)", type: string }
+      - { name: form_title, label: Quote form title, type: string }
+      - name: trust_points
+        label: The 4 boxes under the top section
+        list: { min: 4, max: 4 }
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: string }
+      - { name: intro, label: Intro paragraph under the top section, type: text }
+      - { name: services_title, label: Services section title, type: string }
+      - { name: services_text, label: Services section text, type: text }
+      - { name: sectors_title, label: "'Who we work with' title", type: string }
+      - { name: sectors_text, label: "'Who we work with' text", type: text }
+      - name: sectors
+        label: "'Who we work with' boxes"
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: string }
+      - { name: work_title, label: Recent work title, type: string }
+      - { name: featured_image, label: Big featured photo, type: image }
+      - { name: featured_title, label: Big featured photo caption, type: string }
+      - name: recent_jobs
+        label: Small recent work photos (3 look best)
+        list: { min: 1, max: 6 }
+        fields:
+          - { name: image, label: Photo, type: image }
+          - { name: caption, label: Caption, type: string }
+      - { name: clients_title, label: Client logos title, type: string }
+      - { name: reviews_title, label: Reviews title, type: string }
+      - name: reviews
+        label: Reviews
+        list: true
+        fields:
+          - { name: quote, label: Review text, type: text }
+          - { name: name, label: Name, type: string }
+      - { name: faq_title, label: Questions title, type: string }
+      - { name: faqs, label: "Questions shown (use the question codes from the FAQs page)", type: string, list: true }
+
+  - name: services
+    label: Services
+    type: file
+    path: src/data/services.json
+    fields:
+      - { name: seo_title, label: Services page Google title, type: string }
+      - { name: meta_description, label: Services page Google description, type: text }
+      - { name: page_title, label: Services page title, type: string }
+      - { name: page_text, label: Services page intro, type: text }
+      - name: services
+        label: Services (each one has its own page; the order here is the order on the site)
+        list: true
+        fields:
+          - { name: title, label: Service name, type: string }
+          - { name: slug, label: "Web address (e.g. core-drilling-sydney). Don't change once live.", type: string }
+          - { name: form_option, label: Name in the quote form dropdown, type: string }
+          - { name: card_text, label: Short text (service cards), type: text }
+          - { name: seo_title, label: Google title, type: string }
+          - { name: meta_description, label: Google description, type: text }
+          - { name: h1, label: Page headline, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - { name: image, label: Main photo (leave empty for none), type: image }
+          - { name: image_alt, label: Main photo description (for Google), type: string }
+          - { name: uses_title, label: "List title (e.g. What we cut)", type: string }
+          - { name: uses, label: List, type: string, list: true }
+          - name: sections
+            label: Extra text boxes
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+          - { name: ready, label: "'What to have ready' list (optional)", type: string, list: true }
+          - { name: pricing, label: Pricing text, type: text }
+          - name: photos
+            label: Job photos on this page
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: caption, label: Caption, type: string }
+          - { name: faqs, label: "Questions shown (use the question codes from the FAQs page)", type: string, list: true }
+          - { name: cta, label: "Quote button text (e.g. Quote for core drilling)", type: string }
+      - { name: steps_title, label: "'How it works' title", type: string }
+      - name: steps
+        label: "'How it works' steps"
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: string }
+
+  - name: faqs
+    label: FAQs
+    type: file
+    path: src/data/faqs.json
+    fields:
+      - { name: seo_title, label: Google title, type: string }
+      - { name: meta_description, label: Google description, type: text }
+      - { name: h1, label: Page headline, type: string }
+      - { name: intro, label: Page intro, type: text }
+      - name: groups
+        label: Question groups
+        list: true
+        fields:
+          - { name: title, label: Group title, type: string }
+          - name: items
+            label: Questions
+            list: true
+            fields:
+              - { name: id, label: "Question code (short, no spaces, e.g. cost-core-drilling)", type: string }
+            
