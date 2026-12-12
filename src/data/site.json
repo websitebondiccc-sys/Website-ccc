@@ -1,0 +1,27 @@
+{
+  "business_name": "Custom Concrete Cutting",
+  "phone": "0401 546 831",
+  "email": "cameron@customconcretecutting.com.au",
+  "top_bar": "Concrete cutting and core drilling · Based in Bondi, working across Sydney",
+  "badge": "Fully insured",
+  "service_area": "Based in Bondi. Eastern Suburbs and all of Sydney metro.",
+  "footer_text": "Concrete cutting, core drilling and scanning for builders across Sydney. Based in Bondi.",
+  "footer_address": "Based in Bondi, Sydney NSW",
+  "locality": "Bondi",
+  "region": "NSW",
+  "postcode": "2026",
+  "areas_served": [
+    "Sydney",
+    "Eastern Suburbs",
+    "Sydney CBD",
+    "Inner West",
+    "North Shore",
+    "Northern Beaches",
+    "South Sydney",
+    "Western Sydney"
+  ],
+  "legal_line": "© Custom Concrete Cutting Pty Ltd · ABN 18 617 021 780",
+  "reply_time": "We reply within 48 hours.",
+  "cta_title": "Got something that needs cutting?",
+  "cta_text": "Call us or send the job details and we'll come back to you with a price. Minimum charge from $300 + GST."
+}

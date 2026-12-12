@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Heading from '../components/Heading.astro';
+import Icon from '../components/Icon.astro';
+import PageHead from '../components/PageHead.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import site from '../data/site.json';
+import data from '../data/contact.json';
+import { tel } from '../lib/util.js';
+
+const lines = [
+  { icon: 'phone', label: 'Phone', text: site.phone, href: tel(site.phone) },
+  { icon: 'mail', label: 'Email', text: site.email, href: 'mailto:' + site.email },
+  { icon: 'pin', label: 'Service area', text: site.service_area },
+  { icon: 'clock', label: 'Reply time', text: site.reply_time },
+];
+---
+<Layout title={data.seo_title} description={data.meta_description} active="Contact">
+<PageHead label="Contact" title={data.page_title} text={data.page_text} />
+
+<section style="background:#eef2f8">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:44px;align-items:flex-start">
+    <div style="flex:1 1 380px">
+      <Heading label="Talk to Cameron" title={data.side_title} />
+      <p style="margin:0 0 10px;font-size:18px;color:#4a525e;max-width:46ch">{data.side_text}</p>
+      {lines.map((l) => (
+        <div style="display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid #d7dce5">
+          <div style="flex:none;width:44px;height:44px;border-radius:10px;background:#eef2f8;display:grid;place-items:center"><Icon name={l.icon} /></div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:#4a525e">{l.label}</div>
+            <div style="font-size:19px;font-weight:700;color:#2b2f36;overflow-wrap:anywhere">{l.href ? <a href={l.href} style="text-decoration:none">{l.text}</a> : l.text}</div>
+          </div>
+        </div>
+      ))}
+    </div>
+    <div style="flex:1 1 440px;max-width:560px"><QuoteForm title={data.form_title} showCall={false} /></div>
+  </div>
+</section>
+</Layout>

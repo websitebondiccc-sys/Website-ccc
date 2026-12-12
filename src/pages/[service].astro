@@ -1,0 +1,123 @@
+---
+// One page per service, e.g. /core-drilling-sydney/. Text comes from src/data/services.json.
+import Layout from '../layouts/Layout.astro';
+import Heading from '../components/Heading.astro';
+import Icon from '../components/Icon.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import FaqList from '../components/FaqList.astro';
+import CtaBand from '../components/CtaBand.astro';
+import site from '../data/site.json';
+import data from '../data/services.json';
+import { u, tel } from '../lib/util.js';
+import { pickFaqs, faqSchema } from '../lib/faq.js';
+
+export function getStaticPaths() {
+  return data.services.map((s) => ({ params: { service: s.slug }, props: { s } }));
+}
+const { s } = Astro.props;
+const faqs = pickFaqs(s.faqs);
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: s.h1,
+  serviceType: s.title,
+  description: s.meta_description,
+  url: pageUrl,
+  provider: { '@id': new URL(u('/'), Astro.site).href + '#business' },
+  areaServed: site.areas_served.map((a) => ({ '@type': 'Place', name: a })),
+};
+const others = data.services.filter((o) => o.slug !== s.slug);
+---
+<Layout title={s.seo_title} description={s.meta_description} active="Services" schema={[serviceSchema, faqSchema(faqs)]}>
+
+<section class="pagehead" style="color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:60px 24px 64px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+    <div style="flex:1 1 480px">
+      <div style="font-size:14px;font-weight:700;color:#bcd2f5;margin-bottom:10px"><a href={u('/services/')} style="color:#bcd2f5">Services</a> · {s.title}</div>
+      <h1 style="margin:0 0 16px;font-size:clamp(36px,4.6vw,52px);line-height:1.05;font-weight:700;max-width:18ch;text-wrap:balance">{s.h1}</h1>
+      <p style="margin:0 0 26px;font-size:19px;line-height:1.55;color:#e3ebf8;max-width:56ch">{s.intro}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-white" href="#quote">{s.cta}</a><a class="btn btn-line" href={tel(site.phone)}>Call {site.phone}</a></div>
+    </div>
+    <div style="flex:1 1 380px;max-width:480px">
+      {s.image
+        ? <img src={u(s.image)} alt={s.image_alt} style="width:100%;height:340px;object-fit:cover;object-position:center 45%;border-radius:14px;display:block;box-shadow:0 18px 50px rgba(0,0,0,.3)">
+        : <div style="height:340px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);display:grid;place-items:center"><svg aria-hidden="true" width="150" height="150" viewBox="0 0 24 24" fill="none" stroke="#8fbcf0" stroke-width="1"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 15h18M8 5v14M16 5v14" opacity=".5"/><circle cx="12" cy="12" r="3.2" stroke="#fff" stroke-width="1.4"/></svg></div>}
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:44px">
+    <div style="flex:1 1 440px">
+      <Heading label="What it's for" title={s.uses_title} />
+      <ul style="list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:12px">
+        {s.uses.map((use) => <li style="display:flex;gap:10px;font-size:18px;color:#2b2f36"><Icon name="tick" size={20} />{use}</li>)}
+      </ul>
+    </div>
+    {(s.sections.length > 0 || s.ready.length > 0) && <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:16px">
+      {s.sections.map((sec) => (
+        <div style="background:#eef2f8;border-radius:12px;padding:24px 24px">
+          <h2 style="margin:0 0 8px;font-size:24px;line-height:1.15;color:#2b2f36">{sec.title}</h2>
+          <p style="margin:0;font-size:17px;color:#4a525e">{sec.text}</p>
+        </div>
+      ))}
+      {s.ready.length > 0 && (
+        <div style="border:1px solid #d7dce5;border-radius:12px;padding:24px">
+          <h2 style="margin:0 0 10px;font-size:24px;line-height:1.15;color:#2b2f36">What to have ready</h2>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
+            {s.ready.map((r) => <li style="display:flex;gap:10px;font-size:17px;color:#2b2f36"><Icon name="tick" size={18} />{r}</li>)}
+          </ul>
+        </div>
+      )}
+    </div>}
+  </div>
+</section>
+
+<section style="background:#1c1f24;color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:56px 24px;display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center">
+    <div style="flex:1 1 300px"><Heading label="Pricing" title="What it costs" dark /></div>
+    <div style="flex:2 1 520px">
+      <p style="margin:0 0 10px;font-size:19px;line-height:1.55;color:#dfe4ec">{s.pricing}</p>
+      <p style="margin:0;font-size:16px;color:#b7bec9">All prices exclude GST. Areas served: the Eastern Suburbs and all of Sydney metro.</p>
+    </div>
+  </div>
+</section>
+
+{s.photos.length > 0 && (
+  <section style="background:#fff">
+    <div style="max-width:1200px;margin:0 auto;padding:64px 24px 24px">
+      <Heading label="On site" title="Recent jobs" />
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:22px">
+        {s.photos.map((p) => (
+          <figure style="margin:0;border-radius:12px;overflow:hidden;border:1px solid #d7dce5">
+            <img src={u(p.image)} alt={p.caption} loading="lazy" style="width:100%;height:240px;object-fit:cover;display:block">
+            <figcaption style="padding:12px 16px;font-weight:700;color:#2b2f36">{p.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<section style="background:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:56px 24px 72px;display:flex;flex-wrap:wrap;gap:40px">
+    <div style="flex:1 1 300px"><Heading label="Questions" title={'About ' + s.title.toLowerCase()} /><a href={u('/faqs/')} style="display:flex;gap:6px;align-items:center;font-weight:700;text-decoration:none">All FAQs <Icon name="arrow" size={16} color="currentColor" /></a></div>
+    <div style="flex:2 1 560px"><FaqList items={faqs} /></div>
+  </div>
+</section>
+
+<section id="quote" style="background:#eef2f8;scroll-margin-top:90px">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:44px;align-items:flex-start">
+    <div style="flex:1 1 380px">
+      <Heading label="Get a price" title={s.cta} />
+      <p style="margin:0 0 16px;font-size:18px;color:#4a525e;max-width:46ch">Send the job details and we'll come back with a price. {site.reply_time} For anything urgent, call <a href={tel(site.phone)} style="font-weight:700">{site.phone}</a>.</p>
+      <div style="font-weight:700;color:#2b2f36;margin:24px 0 10px">Other services</div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        {others.map((o) => <a href={u('/' + o.slug + '/')} style="display:flex;gap:6px;align-items:center;font-weight:700;text-decoration:none">{o.title} <Icon name="arrow" size={15} color="currentColor" /></a>)}
+      </div>
+    </div>
+    <div style="flex:1 1 440px;max-width:560px"><QuoteForm title="Send us the job details" showCall={false} service={s.form_option} /></div>
+  </div>
+</section>
+</Layout>

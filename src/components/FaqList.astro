@@ -1,0 +1,13 @@
+---
+// A list of questions. Click a question to open its answer.
+// The answers are still in the page code, so Google and AI search can read them.
+const { items = [], openFirst = true } = Astro.props;
+---
+<div>
+  {items.map((f, i) => (
+    <details style="border-bottom:1px solid #d7dce5;padding:4px 0" open={openFirst && i === 0}>
+      <summary style="cursor:pointer;font-weight:700;font-size:19px;color:#2b2f36;padding:16px 0">{f.question}</summary>
+      <p style="margin:0 0 18px;font-size:17px;color:#4a525e;max-width:70ch">{f.answer}</p>
+    </details>
+  ))}
+</div>

@@ -1,0 +1,71 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Heading from '../components/Heading.astro';
+import Icon from '../components/Icon.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import site from '../data/site.json';
+import data from '../data/eastern-suburbs.json';
+import services from '../data/services.json';
+import { u, tel } from '../lib/util.js';
+---
+<Layout title={data.seo_title} description={data.meta_description}>
+
+<section class="pagehead" style="color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:60px 24px 64px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+    <div style="flex:1 1 480px">
+      <div style="font-size:14px;font-weight:700;color:#bcd2f5;margin-bottom:10px">Eastern Suburbs</div>
+      <h1 style="margin:0 0 16px;font-size:clamp(36px,4.6vw,52px);line-height:1.05;font-weight:700;max-width:18ch;text-wrap:balance">{data.h1}</h1>
+      <p style="margin:0 0 26px;font-size:19px;line-height:1.55;color:#e3ebf8;max-width:56ch">{data.intro}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-white" href="#quote">Get a quote</a><a class="btn btn-line" href={tel(site.phone)}>Call {site.phone}</a></div>
+    </div>
+    <div style="flex:1 1 380px;max-width:480px"><img src={u(data.image)} alt={data.image_alt} style="width:100%;height:340px;object-fit:cover;border-radius:14px;display:block;box-shadow:0 18px 50px rgba(0,0,0,.3)"></div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px">
+    <Heading label="Where we work" title={data.areas_title} />
+    <ul style="list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px">
+      {data.areas.map((a) => <li style="display:flex;gap:6px;align-items:center;padding:9px 15px;border:1px solid #d7dce5;border-radius:40px;font-weight:700;color:#2b2f36;background:#eef2f8"><Icon name="pin" size={15} />{a}</li>)}
+    </ul>
+  </div>
+</section>
+
+<section style="background:#eef2f8">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:44px">
+    <div style="flex:1 1 440px">
+      <Heading label="Local work" title={data.jobs_title} />
+      <ul style="list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:12px">
+        {data.jobs.map((j) => <li style="display:flex;gap:10px;font-size:18px;color:#2b2f36"><Icon name="tick" size={20} />{j}</li>)}
+      </ul>
+    </div>
+    <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:16px">
+      {data.sections.map((sec) => (
+        <div style="background:#fff;border:1px solid #d7dce5;border-radius:12px;padding:24px">
+          <h2 style="margin:0 0 8px;font-size:24px;line-height:1.15;color:#2b2f36">{sec.title}</h2>
+          <p style="margin:0;font-size:17px;color:#4a525e">{sec.text}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:56px 24px">
+    <Heading label="Services" title="What we do in the Eastern Suburbs" />
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+      {services.services.map((s) => <a href={u('/' + s.slug + '/')} style="display:flex;gap:6px;align-items:center;text-decoration:none;font-weight:700;padding:12px 18px;border:2px solid #234fb5;border-radius:40px">{s.title} <Icon name="arrow" size={15} color="currentColor" /></a>)}
+    </div>
+  </div>
+</section>
+
+<section id="quote" style="background:#eef2f8;scroll-margin-top:90px">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:44px;align-items:flex-start">
+    <div style="flex:1 1 380px">
+      <Heading label="Get a price" title="Get a quote" />
+      <p style="margin:0;font-size:18px;color:#4a525e;max-width:46ch">Send the job details and we'll come back with a price. {site.reply_time} For anything urgent, call <a href={tel(site.phone)} style="font-weight:700">{site.phone}</a>.</p>
+    </div>
+    <div style="flex:1 1 440px;max-width:560px"><QuoteForm title="Send us the job details" showCall={false} /></div>
+  </div>
+</section>
+</Layout>

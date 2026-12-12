@@ -1,0 +1,301 @@
+{
+  "seo_title": "Concrete Cutting Services Sydney | Custom Concrete Cutting",
+  "meta_description": "Core drilling, road saw cutting, soff-cutting, hand saw cutting, ring sawing and concrete scanning across Sydney. Based in Bondi. Call 0401 546 831.",
+  "page_title": "Concrete cutting services",
+  "page_text": "Six services, each with its own page. Pick one below or call us if you are not sure what the job needs.",
+  "steps_title": "Three steps from quote to cut",
+  "steps": [
+    {
+      "title": "Send the job",
+      "text": "Photos, suburb, sizes and how thick the concrete is."
+    },
+    {
+      "title": "Get a price",
+      "text": "We come back to you within 48 hours with a quote."
+    },
+    {
+      "title": "We cut",
+      "text": "Cut wet, slurry collected, site left tidy."
+    }
+  ],
+  "services": [
+    {
+      "slug": "core-drilling-sydney",
+      "title": "Core drilling",
+      "form_option": "Core drilling",
+      "card_text": "Holes from 25mm to 500mm through slabs, walls and beams for plumbing, electrical, HVAC and data.",
+      "seo_title": "Core Drilling Sydney | 25mm–500mm Holes | Custom Concrete Cutting",
+      "meta_description": "Concrete core drilling across Sydney, from 25mm to 500mm diameter. Slabs, walls and beams for plumbing, electrical, HVAC and data. Scanning available.",
+      "h1": "Core Drilling in Sydney",
+      "intro": "We drill clean, round holes through concrete slabs, walls and beams without breaking out the area around them. Holes range from 25mm to 500mm in diameter, with smaller sizes on request. Every hole is drilled wet to keep silica dust down, and slurry is collected with a wet vac.",
+      "image": "/images/core-drilling-concrete-slab-sydney.jpg",
+      "image_alt": "Core drilling a hole through a concrete slab in Sydney",
+      "uses_title": "What we core drill for",
+      "uses": [
+        "Plumbing, stormwater and drainage penetrations",
+        "Electrical, communications and data conduits",
+        "HVAC, exhaust and kitchen ducts",
+        "Fire services and sprinkler pipes",
+        "Data centre cable, power and cooling penetrations"
+      ],
+      "sections": [
+        {
+          "title": "Sizes and capacity",
+          "text": "We drill from 25mm up to 500mm diameter through reinforced concrete, block and brick. We drill horizontally through walls, vertically through slabs, and overhead. Tell us the slab or wall thickness when you ask for a quote."
+        },
+        {
+          "title": "Scan before you drill",
+          "text": "Cutting through reinforcement, post-tension cables or a live conduit can stop a job. We offer concrete scanning so holes can be placed clear of steel and services. We recommend it on any suspended slab or commercial site."
+        }
+      ],
+      "ready": [
+        "Hole positions clearly marked out",
+        "Services identified, or scanning booked",
+        "Water supply and 240V power within 30 metres"
+      ],
+      "pricing": "Core drilling is priced by diameter and depth, with heavily reinforced concrete costing more. Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro.",
+      "photos": [
+        {
+          "image": "/images/stitch-drilling-core-holes-concrete-wall-sydney.jpg",
+          "caption": "Large stitch drill core holes through a concrete wall"
+        },
+        {
+          "image": "/images/core-drilling-large-diameter-bellevue-hill.jpg",
+          "caption": "Large-diameter core drilling, Bellevue Hill"
+        },
+        {
+          "image": "/images/core-drilling-175mm-700mm-deep-commercial-sydney.jpg",
+          "caption": "Core drilling a 175mm hole, 700mm deep, on a commercial job"
+        },
+        {
+          "image": "/images/core-drilling-lift-shaft-commercial-sydney.jpg",
+          "caption": "Core drilling in a lift shaft on a commercial job"
+        }
+      ],
+      "faqs": [
+        "cost-core-drilling",
+        "scanning",
+        "site-ready",
+        "commercial"
+      ],
+      "cta": "Quote for core drilling"
+    },
+    {
+      "slug": "road-saw-cutting-sydney",
+      "title": "Road saw cutting",
+      "form_option": "Road saw cutting",
+      "card_text": "Road, floor and push sawing up to 385mm deep through concrete and bitumen.",
+      "seo_title": "Concrete Saw Cutting Sydney | Road & Floor Sawing | Custom Concrete Cutting",
+      "meta_description": "Road, floor and push sawing up to 385mm deep through concrete and bitumen. Trenches, slab removal and driveways across Sydney. Call 0401 546 831.",
+      "h1": "Road Saw Cutting in Sydney",
+      "intro": "We make straight, deep cuts through concrete slabs, roads, driveways and footpaths. Our road and floor saws cut up to 385mm deep through concrete and bitumen. For tighter spaces, our push saw cuts up to 200mm deep. Every cut is made wet to control dust, and slurry is cleaned up as we go.",
+      "image": "/images/road-saw-cutting-driveway-sydney.jpg",
+      "image_alt": "Road saw cutting a concrete driveway in Sydney",
+      "uses_title": "What we saw cut for",
+      "uses": [
+        "Trenches for new plumbing, drainage and electrical services",
+        "Slab sections for removal or replacement",
+        "Driveway, footpath and kerb sections",
+        "Road cuts for service connections and repairs",
+        "Expansion and isolation joints",
+        "Demolition cuts"
+      ],
+      "sections": [
+        {
+          "title": "Road and floor sawing",
+          "text": "Walk-behind saws for long, straight cuts across slabs and roads. Cut depths up to 385mm in concrete and bitumen."
+        },
+        {
+          "title": "Push saw cutting",
+          "text": "A smaller saw for cuts up to 200mm deep where a road saw won't fit, such as inside buildings, on suspended slabs or along walls."
+        }
+      ],
+      "ready": [],
+      "pricing": "Saw cutting is priced per lineal metre, by depth and material. Bitumen costs less than concrete. Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro.",
+      "photos": [
+        {
+          "image": "/images/road-saw-cutting-concrete-slab-sydney.jpg",
+          "caption": "Road saw cutting a concrete slab"
+        },
+        {
+          "image": "/images/road-saw-cutting-harbourside-sydney.jpg",
+          "caption": "Road sawing on a harbourside site"
+        },
+        {
+          "image": "/images/floor-saw-cutting-slab-sydney.jpg",
+          "caption": "Slab cut for new services"
+        },
+        {
+          "image": "/images/road-saw-cutting-sydney-airport-night.jpg",
+          "caption": "Road saw cutting on a night shift at Sydney Airport"
+        }
+      ],
+      "faqs": [
+        "cost-concrete-cutting",
+        "capacity",
+        "site-ready",
+        "dust-slurry"
+      ],
+      "cta": "Quote for road saw cutting"
+    },
+    {
+      "slug": "soff-cutting-sydney",
+      "title": "Soff-cutting",
+      "form_option": "Soff-cutting",
+      "card_text": "Control joints in new slabs, cut early so the slab cracks where you want it to.",
+      "seo_title": "Soff Cutting Sydney | Control Joint Cutting | Custom Concrete Cutting",
+      "meta_description": "Early-entry soff-cutting of control joints in new concrete slabs across Sydney. Cut early so the slab cracks along the joint. Call 0401 546 831.",
+      "h1": "Soff-Cutting and Control Joints in Sydney",
+      "intro": "New concrete shrinks as it cures, and it will crack somewhere. Soff-cutting puts control joints in the slab early, so it cracks in a straight line along the joint instead of at random. We cut joints 35mm deep in new slabs, within hours of finishing, once the surface can take the saw.",
+      "image": "/images/soff-cutting-control-joints-slab-sydney.jpg",
+      "image_alt": "Soff-cutting control joints in a new concrete slab in Sydney",
+      "uses_title": "What we soff-cut",
+      "uses": [
+        "Garage, warehouse and factory floors",
+        "Commercial floor pours and podium slabs",
+        "Driveways, paths and patios",
+        "Residential house slabs"
+      ],
+      "sections": [
+        {
+          "title": "Booking around your pour",
+          "text": "Soff-cutting is time-critical. Book us when you lock in the pour date and tell us the finishing time, so we arrive while the concrete is at the right stage."
+        }
+      ],
+      "ready": [],
+      "pricing": "Soff-cutting is priced per lineal metre of joint. Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro.",
+      "photos": [
+        {
+          "image": "/images/soff-cutting-garage-slab-sydney.jpg",
+          "caption": "Soff-cutting control joints in a new garage slab"
+        }
+      ],
+      "faqs": [
+        "cost-concrete-cutting",
+        "hours",
+        "start"
+      ],
+      "cta": "Book soff-cutting for your pour"
+    },
+    {
+      "slug": "hand-saw-cutting-sydney",
+      "title": "Hand saw cutting",
+      "form_option": "Hand saw cutting",
+      "card_text": "Detail work, tight spaces and cuts that need to be exactly on the line, up to 150mm deep.",
+      "seo_title": "Hand Saw Concrete Cutting Sydney | Openings & Detail Cuts | Custom Concrete Cutting",
+      "meta_description": "Hand saw cutting through concrete, block and brick across Sydney. Openings, detail cuts and tight spaces, up to 150mm deep. Call 0401 546 831.",
+      "h1": "Hand Saw Concrete Cutting in Sydney",
+      "intro": "Hand-held saws suit detail work, tight spaces and cuts that need to be exactly on the line. They cut up to 150mm deep through concrete and brick. Cuts are made wet, and the area is left tidy for the next trade.",
+      "image": "/images/hand-saw-cutting-concrete-wall-sydney.jpg",
+      "image_alt": "Hand saw cutting a concrete wall in Sydney",
+      "uses_title": "What we cut",
+      "uses": [
+        "Access openings and service pits",
+        "Detail and corner cuts",
+        "Wall and block cutting for renovations and extensions",
+        "Sandstone and retaining walls",
+        "Small jobs and touch-ups"
+      ],
+      "sections": [],
+      "ready": [],
+      "pricing": "Wall cutting is priced per lineal metre by depth and material. Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro.",
+      "photos": [
+        {
+          "image": "/images/block-wall-cutting-190mm-sydney.jpg",
+          "caption": "Cutting a 190mm block wall on a residential job"
+        },
+        {
+          "image": "/images/wall-cutting-rendered-wall-sydney.jpg",
+          "caption": "Cuts through a rendered wall"
+        },
+        {
+          "image": "/images/hand-saw-cutting-blockwork-hotel-sydney-cbd.jpg",
+          "caption": "Hand saw cutting blockwork at a new hotel, Sydney CBD"
+        },
+        {
+          "image": "/images/hand-saw-cutting-slab-sydney-airport-night.jpg",
+          "caption": "Hand saw cutting a slab on a night shift at Sydney Airport"
+        }
+      ],
+      "faqs": [
+        "capacity",
+        "scanning",
+        "clean-up"
+      ],
+      "cta": "Quote for hand saw cutting"
+    },
+    {
+      "slug": "ring-saw-cutting-sydney",
+      "title": "Ring saw cutting",
+      "form_option": "Ring saw cutting",
+      "card_text": "Detail work, openings and tight spaces like a hand saw, but deeper, up to 265mm.",
+      "seo_title": "Ring Saw Cutting Sydney | Deep Wall Cuts up to 265mm | Custom Concrete Cutting",
+      "meta_description": "Ring saw cutting through concrete, block and brick walls across Sydney, up to 265mm deep. Door, window and access openings. Call 0401 546 831.",
+      "h1": "Ring Saw Cutting in Sydney",
+      "intro": "Ring saws do the same jobs as a hand saw, but cut deeper, up to 265mm, so thicker walls can often be cut from one side. They cut through concrete, block and brick. Cuts are made wet, and the area is left tidy for the next trade.",
+      "image": "/images/ring-saw-wall-opening-sydney.jpg",
+      "image_alt": "Ring saw cutting a concrete wall in Sydney",
+      "uses_title": "What we cut",
+      "uses": [
+        "Access openings and service pits",
+        "Detail and corner cuts",
+        "Wall and block cutting for renovations and extensions",
+        "Sandstone and retaining walls",
+        "Small jobs and touch-ups"
+      ],
+      "sections": [],
+      "ready": [],
+      "pricing": "Wall cutting is priced per lineal metre by depth and material. Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro.",
+      "photos": [],
+      "faqs": [
+        "capacity",
+        "scanning",
+        "clean-up"
+      ],
+      "cta": "Quote for ring saw cutting"
+    },
+    {
+      "slug": "concrete-scanning-sydney",
+      "title": "Concrete scanning",
+      "form_option": "Concrete scanning",
+      "card_text": "Locate reinforcement and embedded services before you cut or drill.",
+      "seo_title": "Concrete Scanning Sydney | Scan Before You Cut | Custom Concrete Cutting",
+      "meta_description": "Concrete scanning across Sydney to locate reinforcement, conduits and embedded services before core drilling or saw cutting. Call 0401 546 831.",
+      "h1": "Concrete Scanning in Sydney",
+      "intro": "Before a hole or cut goes into a slab or wall, it pays to know what's inside it. We scan concrete to locate reinforcement, conduits and other embedded services, then mark them up on the surface. Holes and cuts can then be placed clear of anything that would stop the job or put people at risk.",
+      "image": "/images/concrete-scanning-wall-before-core-drilling-sydney.jpg",
+      "image_alt": "Scanning a concrete wall before core drilling in Sydney",
+      "uses_title": "When to scan",
+      "uses": [
+        "Before core drilling or saw cutting suspended slabs",
+        "On commercial sites and data centres, where live services may run through the concrete",
+        "In older buildings with no reliable drawings",
+        "When the engineer or head contractor requires it before penetrations"
+      ],
+      "sections": [
+        {
+          "title": "Scan and cut in one visit",
+          "text": "Because we scan and cut, there's one booking and one crew. We scan, mark up, then drill or cut in the same visit wherever possible."
+        }
+      ],
+      "ready": [],
+      "pricing": "Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro.",
+      "photos": [
+        {
+          "image": "/images/locating-services-in-wall-before-cutting-sydney.jpg",
+          "caption": "Locating services in a wall before drilling"
+        },
+        {
+          "image": "/images/concrete-scanning-slab-before-cutting-sydney.jpg",
+          "caption": "Scanning a slab before cutting"
+        }
+      ],
+      "faqs": [
+        "scanning",
+        "commercial",
+        "site-ready"
+      ],
+      "cta": "Book scanning"
+    }
+  ]
+}

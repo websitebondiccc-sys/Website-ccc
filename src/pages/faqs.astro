@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Heading from '../components/Heading.astro';
+import PageHead from '../components/PageHead.astro';
+import FaqList from '../components/FaqList.astro';
+import CtaBand from '../components/CtaBand.astro';
+import data from '../data/faqs.json';
+import { faqSchema } from '../lib/faq.js';
+
+const all = [];
+for (const g of data.groups) for (const item of g.items) all.push(item);
+---
+<Layout title={data.seo_title} description={data.meta_description} active="FAQs" schema={[faqSchema(all)]}>
+<PageHead label="FAQs" title={data.h1} text={data.intro} />
+
+<div style="background:#fff;border-bottom:1px solid #d7dce5">
+  <div style="max-width:1200px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:10px">
+    {data.groups.map((g, i) => <a href={'#group-' + i} style="text-decoration:none;font-weight:700;padding:10px 16px;border:1px solid #d7dce5;border-radius:40px">{g.title}</a>)}
+  </div>
+</div>
+
+{data.groups.map((g, i) => (
+  <section id={'group-' + i} style={`background:${i % 2 ? '#eef2f8' : '#fff'};scroll-margin-top:90px`}>
+    <div style="max-width:1200px;margin:0 auto;padding:56px 24px;display:flex;flex-wrap:wrap;gap:30px 40px">
+      <div style="flex:1 1 280px"><Heading title={g.title} /></div>
+      <div style="flex:2 1 560px"><FaqList items={g.items} openFirst={false} /></div>
+    </div>
+  </section>
+))}
+
+<CtaBand />
+</Layout>

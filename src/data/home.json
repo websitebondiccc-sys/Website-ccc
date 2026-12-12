@@ -1,0 +1,90 @@
+{
+  "seo_title": "Concrete Cutting & Core Drilling Sydney | Custom Concrete Cutting",
+  "meta_description": "Concrete cutting, core drilling and scanning for builders, commercial and data centre projects across Sydney. Based in Bondi. Call 0401 546 831.",
+  "h1": "Concrete Cutting & Core Drilling in Sydney",
+  "subheading": "Clean, accurate cuts for Sydney's builders. Commercial, data centre and residential projects, based in the Eastern Suburbs.",
+  "badges": [
+    "Fully insured",
+    "Concrete scanning available",
+    "Night and weekend work"
+  ],
+  "hero_trust": "Trusted by ADCO & ICON",
+  "form_title": "Get a quick quote",
+  "trust_points": [
+    {
+      "title": "Fully insured",
+      "text": "Certificates of currency ready for your induction."
+    },
+    {
+      "title": "Most jobs within 2 days",
+      "text": "Call for urgent work, nights and weekends."
+    },
+    {
+      "title": "Cut wet, left clean",
+      "text": "Silica dust kept down and slurry collected."
+    },
+    {
+      "title": "Scan before we cut",
+      "text": "Concrete scanning to find steel and services."
+    }
+  ],
+  "intro": "Custom Concrete Cutting is a concrete cutting and core drilling contractor based in Bondi, working on commercial, data centre and residential projects across Sydney. Owner-operator Cameron is a carpenter and former site manager, so he plans every cut around your program and the next trade. We core drill holes from 25mm to 500mm, saw cut up to 385mm deep, and scan concrete before we cut.",
+  "services_title": "Concrete cutting services",
+  "services_text": "Accurate cutting and core drilling that keeps your project moving.",
+  "sectors_title": "Who we work with",
+  "sectors_text": "From multi-level commercial builds and data centres to renovations at home.",
+  "sectors": [
+    {
+      "title": "Commercial builds",
+      "text": "Head contractors, formwork crews and trades on multi-level sites."
+    },
+    {
+      "title": "Data centres",
+      "text": "Cable, power and cooling penetrations, scanned first and cut to program, including nights."
+    },
+    {
+      "title": "Residential",
+      "text": "Renovations, extensions, driveways and new openings."
+    },
+    {
+      "title": "Trades",
+      "text": "Penetrations for plumbers, electricians and HVAC installers."
+    }
+  ],
+  "work_title": "Jobs from the field",
+  "featured_image": "/images/road-saw-cutting-harbourside-sydney.jpg",
+  "featured_title": "Road sawing with a harbour view",
+  "recent_jobs": [
+    {
+      "image": "/images/core-drilling-concrete-slab-sydney.jpg",
+      "caption": "Core drilling through a slab"
+    },
+    {
+      "image": "/images/ring-saw-wall-opening-sydney.jpg",
+      "caption": "Ring sawing a wall"
+    },
+    {
+      "image": "/images/hand-saw-cutting-concrete-wall-sydney.jpg",
+      "caption": "Hand sawing on a residential job"
+    }
+  ],
+  "clients_title": "Working with Sydney's builders",
+  "reviews_title": "Builders come back to us",
+  "reviews": [
+    {
+      "quote": "Great service, Cameron was super helpful and responsive. Would recommend.",
+      "name": "Nick Wilson"
+    },
+    {
+      "quote": "Reliable and quality work every time. Highly recommend.",
+      "name": "Adam Westwood"
+    }
+  ],
+  "faq_title": "Common questions",
+  "faqs": [
+    "cost-concrete-cutting",
+    "areas",
+    "commercial",
+    "quote-needs"
+  ]
+}

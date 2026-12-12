@@ -1,0 +1,10 @@
+---
+const { label, title, text } = Astro.props;
+---
+<section class="pagehead" style="color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:72px 24px 64px">
+    <div style="font-size:14px;font-weight:700;color:#bcd2f5;margin-bottom:10px">{label}</div>
+    <h1 style="margin:0 0 14px;font-size:52px;line-height:1.05;font-weight:700;max-width:18ch;text-wrap:balance">{title}</h1>
+    <p style="margin:0;font-size:19px;color:#e3ebf8;max-width:56ch">{text}</p>
+  </div>
+</section>

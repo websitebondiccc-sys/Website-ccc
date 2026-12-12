@@ -1,0 +1,13 @@
+---
+import site from '../data/site.json';
+import { u, tel } from '../lib/util.js';
+---
+<section style="background:linear-gradient(120deg,#234fb5,#1a3a8a);color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:54px 24px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+    <div style="flex:1 1 420px">
+      <h2 style="margin:0 0 8px;font-size:38px;line-height:1.1;font-weight:700;color:#fff">{site.cta_title}</h2>
+      <p style="margin:0;font-size:18px;color:#dce7fa;max-width:52ch">{site.cta_text}</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-white" href={u('/contact/')}>Get a quote</a><a class="btn btn-line" href={tel(site.phone)}>Call {site.phone}</a></div>
+  </div>
+</section>

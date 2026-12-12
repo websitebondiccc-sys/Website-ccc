@@ -1,0 +1,45 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Heading from '../components/Heading.astro';
+import Icon from '../components/Icon.astro';
+import PageHead from '../components/PageHead.astro';
+import CtaBand from '../components/CtaBand.astro';
+import data from '../data/services.json';
+import { u } from '../lib/util.js';
+---
+<Layout title={data.seo_title} description={data.meta_description} active="Services">
+<PageHead label="Services" title={data.page_title} text={data.page_text} />
+
+<section style="background:#eef2f8">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:20px">
+    {data.services.map((s, i) => (
+      <a href={u('/' + s.slug + '/')} style="display:flex;flex-wrap:wrap;text-decoration:none;color:inherit;background:#fff;border:1px solid #d7dce5;border-radius:14px;overflow:hidden">
+        {s.image
+          ? <img src={u(s.image)} alt={s.image_alt} loading="lazy" style="flex:1 1 320px;max-width:100%;height:260px;object-fit:cover;object-position:center 45%;display:block">
+          : <div style="flex:1 1 320px;height:260px;background:linear-gradient(135deg,#1a3a8a,#234fb5);display:grid;place-items:center"><svg aria-hidden="true" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#8fbcf0" stroke-width="1.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 15h18M8 5v14M16 5v14" opacity=".55"/><circle cx="12" cy="12" r="3.2" stroke="#fff" stroke-width="1.6"/></svg></div>}
+        <div style="flex:2 1 420px;padding:30px 30px;display:flex;flex-direction:column;gap:10px;justify-content:center">
+          <h2 style="margin:0;font-size:30px;line-height:1.1;color:#2b2f36">{s.title}</h2>
+          <p style="margin:0;font-size:18px;color:#4a525e;max-width:60ch">{s.card_text}</p>
+          <div style="display:flex;gap:6px;align-items:center;font-weight:700;color:#234fb5;margin-top:4px">Sizes, pricing and FAQs <Icon name="arrow" size={16} color="currentColor" /></div>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<section style="background:#1c1f24;color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:68px 24px">
+    <Heading label="How it works" title={data.steps_title} dark />
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px">
+      {data.steps.map((st, n) => (
+        <div style="background:#22262d;border:1px solid #353b44;border-radius:12px;padding:24px 22px">
+          <div style="width:40px;height:40px;border-radius:50%;background:#4a90d9;color:#16181c;font-weight:700;font-size:19px;display:grid;place-items:center;margin-bottom:14px">{n + 1}</div>
+          <div style="font-weight:700;font-size:20px;color:#fff">{st.title}</div><div style="font-size:16px;color:#b7bec9;margin-top:4px">{st.text}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<CtaBand />
+</Layout>

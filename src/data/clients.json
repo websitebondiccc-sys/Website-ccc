@@ -1,0 +1,49 @@
+{
+  "clients": [
+    {
+      "name": "ADCO",
+      "logo": "/images/logo-adco.svg",
+      "height": 52
+    },
+    {
+      "name": "ICON",
+      "logo": "/images/logo-icon.svg",
+      "height": 34
+    },
+    {
+      "name": "Versatile Construction",
+      "logo": "/images/logo-versatile.png",
+      "height": 34
+    },
+    {
+      "name": "Dallad",
+      "logo": "/images/logo-dallad.png",
+      "height": 46
+    },
+    {
+      "name": "Sandlik",
+      "logo": "/images/logo-sandlik.png",
+      "height": 30
+    },
+    {
+      "name": "Kuatro",
+      "logo": "/images/logo-kuatro.svg",
+      "height": 26
+    },
+    {
+      "name": "MAX Build",
+      "logo": "/images/logo-maxbuild.png",
+      "height": 50
+    },
+    {
+      "name": "Re-Form",
+      "logo": "/images/logo-reform.png",
+      "height": 48
+    },
+    {
+      "name": "Ben Rafferty Air & Electrical",
+      "logo": "/images/logo-rafferty.png",
+      "height": 50
+    }
+  ]
+}

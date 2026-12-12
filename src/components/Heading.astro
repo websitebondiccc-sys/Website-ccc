@@ -1,0 +1,6 @@
+---
+// The small blue label above a section title, plus the title itself.
+const { label, title, dark = false } = Astro.props;
+---
+{label && <div style={`font-size:14px;font-weight:700;color:${dark ? '#8fbcf0' : '#234fb5'};margin-bottom:8px`}>{label}</div>}
+<h2 style={`margin:0 0 12px;font-size:40px;line-height:1.08;font-weight:700;color:${dark ? '#fff' : '#2b2f36'};text-wrap:balance`}>{title}</h2>

@@ -1,0 +1,141 @@
+---
+import site from '../data/site.json';
+import services from '../data/services.json';
+import Icon from '../components/Icon.astro';
+import { u, tel } from '../lib/util.js';
+
+const { title, description = site.footer_text, active = '', schema = [], noindex = false } = Astro.props;
+const nav = [
+  ['Home', '/'],
+  ['Services', '/services/'],
+  ['Projects', '/projects/'],
+  ['About', '/about/'],
+  ['FAQs', '/faqs/'],
+  ['Contact', '/contact/'],
+];
+const heroImage = u('/images/road-saw-cutting-harbourside-sydney.jpg');
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const homeUrl = new URL(u('/'), Astro.site).href;
+
+// Business details for Google and AI search, on every page.
+const business = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': homeUrl + '#business',
+  name: site.business_name,
+  url: homeUrl,
+  telephone: '+61' + site.phone.replace(/\s/g, '').slice(1),
+  email: site.email,
+  image: new URL(u('/images/road-saw-cutting-harbourside-sydney.jpg'), Astro.site).href,
+  logo: new URL(u('/images/ccc-logo.svg'), Astro.site).href,
+  priceRange: 'From $300 + GST',
+  address: { '@type': 'PostalAddress', addressLocality: site.locality, addressRegion: site.region, postalCode: site.postcode, addressCountry: 'AU' },
+  areaServed: site.areas_served.map((a) => ({ '@type': 'Place', name: a })),
+  openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], opens: '00:00', closes: '23:59' }],
+};
+const allSchema = [business, ...schema];
+const heroCss = `.hero{background:linear-gradient(100deg,rgba(16,24,44,.92) 0%,rgba(26,58,138,.72) 55%,rgba(16,24,44,.55) 100%),url(${heroImage}) center 40%/cover}
+.pagehead{background:linear-gradient(100deg,rgba(16,24,44,.92),rgba(26,58,138,.75)),url(${heroImage}) center 35%/cover}`;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex">}
+<meta property="og:type" content="website">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={business.image}>
+{allSchema.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)}></script>)}
+<link rel="icon" href={u('/images/ccc-logo.svg')} type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap">
+<style is:global>
+body{margin:0;font-family:Calibri,Carlito,'Segoe UI',system-ui,sans-serif;color:#16181c;background:#fff}
+a{color:#234fb5}a:hover{color:#1a3a8a}
+.nav a{color:#2b2f36;text-decoration:none;font-weight:700;font-size:16px;padding:10px 4px}
+.nav a:hover{color:#234fb5}
+.nav a.on{color:#234fb5;border-bottom:3px solid #4a90d9}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:16px;padding:14px 24px;border-radius:8px}
+.btn-blue{background:#234fb5;color:#fff}.btn-blue:hover{background:#1a3a8a;color:#fff}
+.btn-white{background:#fff;color:#234fb5}.btn-white:hover{color:#1a3a8a}
+.btn-line{border:2px solid rgba(255,255,255,.7);color:#fff}.btn-line:hover{color:#fff;background:rgba(255,255,255,.12)}
+.btn-outline{border:2px solid #234fb5;color:#234fb5;padding:12px 22px}
+.dd{position:relative}
+.dd-menu{display:none;position:absolute;left:-12px;top:100%;min-width:250px;background:#fff;border:1px solid #d7dce5;border-radius:10px;box-shadow:0 14px 34px rgba(16,24,44,.16);padding:8px;z-index:30}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:flex;flex-direction:column}
+.nav .dd-menu a{padding:10px 12px;border-radius:6px;font-size:15px;border:0}
+.nav .dd-menu a:hover{background:#eef2f8}
+.foot a{color:#c9d0da;text-decoration:none}.foot a:hover{color:#fff}
+input,select,textarea{font:inherit;font-size:16px}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marq-track{animation:marq 30s linear infinite}.marq:hover .marq-track{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.marq-track{animation:none}}
+</style>
+<style is:inline set:html={heroCss}></style>
+</head>
+<body>
+<div style="background:#2b2f36;color:#dfe4ec;font-size:14px">
+  <div style="max-width:1200px;margin:0 auto;padding:8px 24px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center">
+    <div>{site.top_bar}</div>
+    <div>{site.badge}</div>
+  </div>
+</div>
+<header style="background:#fff;border-bottom:1px solid #d7dce5;position:sticky;top:0;z-index:20">
+  <div style="max-width:1200px;margin:0 auto;padding:10px 24px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between">
+    <a href={u('/')} style="display:flex;align-items:center"><img src={u('/images/ccc-logo.svg')} alt={site.business_name} style="height:58px;width:auto;display:block"></a>
+    <nav class="nav" style="display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center">
+      {nav.map(([name, href]) => name === 'Services' ? (
+        <div class="dd">
+          <a href={u(href)} class={name === active ? 'on' : ''} aria-haspopup="true">{name} <span aria-hidden="true" style="font-size:11px">▼</span></a>
+          <div class="dd-menu">
+            <a href={u(href)}>All services</a>
+            {services.services.map((s) => <a href={u('/' + s.slug + '/')}>{s.title}</a>)}
+          </div>
+        </div>
+      ) : <a href={u(href)} class={name === active ? 'on' : ''}>{name}</a>)}
+    </nav>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <a href={tel(site.phone)} style="display:flex;gap:8px;align-items:center;font-weight:700;color:#2b2f36;text-decoration:none;font-size:17px"><Icon name="phone" size={16} color="currentColor" />{site.phone}</a>
+      <a class="btn btn-blue" href={u('/contact/')} style="padding:11px 18px;font-size:15px">Get a quote</a>
+    </div>
+  </div>
+</header>
+
+<main><slot /></main>
+
+<footer class="foot" style="background:#16181c;color:#aab2bf;font-size:15px">
+  <div style="max-width:1200px;margin:0 auto;padding:52px 24px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
+    <div>
+      <img src={u('/images/ccc-logo.svg')} alt={site.business_name} style="height:64px;width:auto;background:#fff;border-radius:8px;padding:6px 10px">
+      <p style="margin:14px 0 0;max-width:30ch">{site.footer_text}</p>
+    </div>
+    <div>
+      <div style="color:#fff;font-weight:700;margin-bottom:10px">Services</div>
+      <div style="display:flex;flex-direction:column;gap:7px">
+        {services.services.map((s) => <a href={u('/' + s.slug + '/')}>{s.title}</a>)}
+      </div>
+    </div>
+    <div>
+      <div style="color:#fff;font-weight:700;margin-bottom:10px">Company</div>
+      <div style="display:flex;flex-direction:column;gap:7px"><a href={u('/about/')}>About</a><a href={u('/projects/')}>Projects</a><a href={u('/concrete-cutting-eastern-suburbs/')}>Eastern Suburbs</a><a href={u('/faqs/')}>FAQs</a><a href={u('/contact/')}>Contact</a></div>
+    </div>
+    <div>
+      <div style="color:#fff;font-weight:700;margin-bottom:10px">Get in touch</div>
+      <div style="display:flex;flex-direction:column;gap:7px">
+        <a href={tel(site.phone)}>{site.phone}</a>
+        <a href={'mailto:' + site.email} style="overflow-wrap:anywhere">{site.email}</a>
+        <span>{site.footer_address}</span>
+      </div>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;padding:18px 24px 26px;border-top:1px solid #2f343c;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px">
+    <span>{site.legal_line}</span><span>{site.badge}</span>
+  </div>
+</footer>
+</body>
+</html>

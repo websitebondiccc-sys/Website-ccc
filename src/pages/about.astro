@@ -1,0 +1,59 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Heading from '../components/Heading.astro';
+import Icon from '../components/Icon.astro';
+import PageHead from '../components/PageHead.astro';
+import Clients from '../components/Clients.astro';
+import CtaBand from '../components/CtaBand.astro';
+import data from '../data/about.json';
+import home from '../data/home.json';
+import { u } from '../lib/util.js';
+
+const valueIcons = ['clock', 'drop', 'shield'];
+---
+<Layout title={data.seo_title} description={data.meta_description} active="About">
+<PageHead label="About us" title={data.page_title} text={data.page_text} />
+
+<section style="background:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:68px 24px;display:flex;flex-wrap:wrap;gap:44px;align-items:center">
+    <div style="flex:1 1 440px">
+      <Heading label="Our story" title={data.story_title} />
+      {data.story.map((para) => <p style="margin:0 0 14px;font-size:18px;color:#4a525e;max-width:58ch">{para}</p>)}
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn btn-blue" href={u('/contact/')}>Get a quote</a><a class="btn btn-outline" href={u('/services/')}>See our services</a></div>
+    </div>
+    <div style="flex:1 1 400px;border-radius:14px;overflow:hidden;height:460px"><img src={u(data.story_image)} alt={data.story_image_alt} loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"></div>
+  </div>
+</section>
+
+<section style="background:#1c1f24;color:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:60px 24px;display:flex;flex-wrap:wrap;gap:24px 48px">
+    <div style="flex:1 1 280px"><Heading label="Background" title={data.credentials_title} dark /></div>
+    <ul style="flex:2 1 560px;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 24px">
+      {data.credentials.map((c) => <li style="display:flex;gap:10px;font-size:18px;color:#dfe4ec"><Icon name="tick" size={20} color="#8fbcf0" />{c}</li>)}
+    </ul>
+  </div>
+</section>
+
+<section style="background:#eef2f8">
+  <div style="max-width:1200px;margin:0 auto;padding:68px 24px">
+    <Heading label="How we work" title={data.values_title} />
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:26px">
+      {data.values.map((v, i) => (
+        <div style="background:#fff;border:1px solid #d7dce5;border-radius:12px;padding:26px 22px">
+          <div style="width:48px;height:48px;border-radius:10px;background:#eef2f8;display:grid;place-items:center;margin-bottom:14px"><Icon name={valueIcons[i % valueIcons.length]} /></div>
+          <div style="font-weight:700;font-size:20px;color:#2b2f36">{v.title}</div><div style="font-size:16px;color:#4a525e;margin-top:4px">{v.text}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div style="max-width:1200px;margin:0 auto;padding:60px 24px">
+    <Heading label="Trusted by" title={home.clients_title} />
+    <Clients />
+  </div>
+</section>
+
+<CtaBand />
+</Layout>

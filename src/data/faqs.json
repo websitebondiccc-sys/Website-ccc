@@ -1,0 +1,98 @@
+{
+  "seo_title": "Concrete Cutting FAQs | Custom Concrete Cutting Sydney",
+  "meta_description": "Prices, capacities, site requirements and availability for concrete cutting, core drilling and scanning across Sydney. Call 0401 546 831.",
+  "h1": "Concrete cutting and core drilling FAQs",
+  "intro": "Straight answers on prices, sizes, site requirements and when we can start. All prices exclude GST.",
+  "groups": [
+    {
+      "title": "Pricing and quotes",
+      "items": [
+        {
+          "id": "cost-concrete-cutting",
+          "question": "How much does concrete cutting cost in Sydney?",
+          "answer": "Every job is priced on the size and depth of the cut or hole, the material, the steel and the access. Our minimum charge is $300 + GST in business hours, plus $50 transport and establishment within Sydney metro. Call us or send the measurements and we'll come back with a price."
+        },
+        {
+          "id": "cost-core-drilling",
+          "question": "How much does core drilling cost?",
+          "answer": "Core drilling is priced by hole diameter and depth. Larger and deeper holes, and heavily reinforced concrete, cost more. Send the hole sizes, slab or wall thickness and number of holes for a quote. The minimum charge applies."
+        },
+        {
+          "id": "quote-needs",
+          "question": "What do you need from me for a quote?",
+          "answer": "The suburb, what needs cutting or drilling, the sizes (hole diameters, cut length and depth), the slab or wall thickness, site access and when you need it done."
+        },
+        {
+          "id": "gst",
+          "question": "Do your prices include GST?",
+          "answer": "No. All prices exclude GST."
+        }
+      ]
+    },
+    {
+      "title": "Before we start",
+      "items": [
+        {
+          "id": "scanning",
+          "question": "Do you scan concrete before cutting or drilling?",
+          "answer": "Yes. We offer concrete scanning to locate reinforcement, conduits and other embedded services before we cut. We recommend it on any suspended slab, commercial site or job where services may be in the concrete."
+        },
+        {
+          "id": "site-ready",
+          "question": "What do I need to have ready on site?",
+          "answer": "A water supply, 240V power within 30 metres of the work area, and every cut or hole clearly marked out. All services (water, sewer, gas, electrical) need to be identified and shown to the operator, or booked in for scanning."
+        },
+        {
+          "id": "dust-slurry",
+          "question": "Do you control dust and slurry?",
+          "answer": "Yes. We cut and drill wet to keep silica dust down, and collect the slurry with a wet vac so the area is clean for the next trade."
+        },
+        {
+          "id": "capacity",
+          "question": "How big and how deep can you cut?",
+          "answer": "Core holes from 25mm to 500mm diameter (smaller or larger on request). Road and floor saw cuts up to 385mm deep, ring saw up to 265mm, push saw up to 200mm and hand-held saw up to 150mm. Different depths on request."
+        }
+      ]
+    },
+    {
+      "title": "Availability and areas",
+      "items": [
+        {
+          "id": "areas",
+          "question": "What areas do you cover?",
+          "answer": "We're based in Bondi and work in the Eastern Suburbs every week. We travel across all of Sydney metro, including the CBD, Inner West, North Shore, Northern Beaches, and South and Western Sydney."
+        },
+        {
+          "id": "hours",
+          "question": "What are your hours? Do you work nights and weekends?",
+          "answer": "We work 24 hours a day, 7 days a week, including nights and weekends, to suit your site."
+        },
+        {
+          "id": "start",
+          "question": "How quickly can you start?",
+          "answer": "Most jobs within 2 working days. Call for urgent work."
+        }
+      ]
+    },
+    {
+      "title": "Commercial sites",
+      "items": [
+        {
+          "id": "commercial",
+          "question": "Can you work on live commercial sites and data centres?",
+          "answer": "Yes. Cameron has run commercial sites himself, so inductions, SWMS, permits and working around a program are standard for us. We can work nights and weekends to suit live or critical environments."
+        },
+        {
+          "id": "insured",
+          "question": "Are you insured?",
+          "answer": "Yes. We hold public liability insurance, and certificates of currency are available for inductions."
+        },
+        {
+          "id": "clean-up",
+          "question": "Do you clean up after the job?",
+          "answer": "Yes. Slurry is vacuumed, offcuts are either removed or stacked for the builder's bin, and the area is left tidy."
+        }
+      ]
+    }
+  ]
+}
